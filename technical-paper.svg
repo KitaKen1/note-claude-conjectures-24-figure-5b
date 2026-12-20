@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="490" viewBox="0 0 400 490" role="img" aria-labelledby="title desc">
+  <title id="title">Technical paper — interpretation of Figure 5b in Claude Conjectures #24</title>
+  <desc id="desc">In the sister species, 112 of 164 junctions between the leader and an internal coding sequence fell at predicted guide boundaries. The technical paper interprets the partial RNAs as snapshots of stepwise assembly. The hatched segment illustrates a predicted next step. No individual RNA was followed over time.</desc>
+  <defs>
+    <pattern id="predicted" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#e5f7ef"/>
+      <path d="M-1 1L1 -1M-1 8L8 -1M6 8L8 6" stroke="#45998b" stroke-width="2.4"/>
+    </pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="398" height="488" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="400" height="490" fill="#fffefa"/>
+    <path d="M0 0H400V5H0Z" fill="#9b491d"/>
+    <path d="M0 417H400V490H0Z" fill="#fcf0e2"/>
+  </g>
+  <rect x="1" y="1" width="398" height="488" rx="14" fill="none" stroke="#c1d1cc" stroke-width="1.5"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#15343c" text-anchor="middle">
+    <text x="21" y="39" text-anchor="start" font-size="24" font-weight="700">Technical paper</text>
+    <text x="378" y="38" text-anchor="end" font-size="15.5" font-weight="600" fill="#9b491d">p. 14 · Fig. 5b</text>
+    <path d="M22 56H378" stroke="#cddbd6" stroke-width="1.3"/>
+    <!-- Identical observation in the two panels. The guide ends at the join. -->
+    <g font-size="18">
+      <text x="200" y="84">In the sister species, <tspan font-weight="700">112 of 164</tspan> junctions</text>
+      <text x="200" y="108">fell at predicted guide boundaries.</text>
+    </g>
+    <g font-size="16" font-weight="600">
+      <text x="24" y="159" font-size="15.5" text-anchor="start" fill="#425b64">RNA read</text>
+      <path d="M200 136H109Q101 136 101 144V162Q101 170 109 170H200Z" fill="#f8d9a5"/>
+      <path d="M200 136H368Q376 136 376 144V162Q376 170 368 170H200Z" fill="#006b63"/>
+      <text x="150" y="159" fill="#643510">5′ leader</text>
+      <text x="288" y="159" fill="#fff">Coding segment</text>
+      <path transform="translate(77 0)" d="M134 171V184 M148 171V184 M162 171V184 M176 171V184 M190 171V184 M204 171V184 M218 171V184 M232 171V184 M246 171V184 M260 171V184 M274 171V184" stroke="#938bb6" stroke-width="2"/>
+      <rect x="200" y="184" width="162" height="28" rx="5" fill="#ebe9f8"/>
+      <text x="281" y="203.5" fill="#47447f" font-size="15.5">Guide template</text>
+      <text x="186" y="203" font-size="15" fill="#595396">3′</text>
+      <path d="M200 125V214" stroke="#15343c" stroke-width="2.4"/>
+      <circle cx="200" cy="126" r="4.3" fill="#15343c"/>
+    </g>
+    <!-- This arrow denotes an interpretation. Extension was not tracked. -->
+    <path d="M200 225V259 M195 253L200 259L205 253" fill="none" stroke="#425b64" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="200" y="282" font-size="16.5" font-weight="700">Stepwise assembly</text>
+    <path d="M200 302H124L131 296M124 302L131 308" fill="none" stroke="#006b63" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+    <path d="M123 315H31Q24 315 24 322V339Q24 346 31 346H123Z" fill="#f8d9a5"/>
+    <rect x="123" y="315" width="77" height="31" fill="url(#predicted)" stroke="#006b63" stroke-width="1.2"/>
+    <path d="M200 315H369Q376 315 376 322V339Q376 346 369 346H200Z" fill="#006b63"/>
+    <g font-size="15.5" font-weight="600">
+      <text x="73" y="336" fill="#643510">5′ leader</text>
+      <text x="288" y="336" fill="#fff">Coding segment</text>
+    </g>
+    <g font-size="16.5">
+      <text x="200" y="374">The coding sequence would grow toward</text>
+      <text x="200" y="396">the leader, one guide at a time.</text>
+    </g>
+    <g fill="#873d15" font-size="18" font-weight="700">
+      <text x="200" y="446">The paper interprets the partial RNAs</text>
+      <text x="200" y="470">as mRNAs caught mid-assembly.</text>
+    </g>
+  </g>
+</svg>
