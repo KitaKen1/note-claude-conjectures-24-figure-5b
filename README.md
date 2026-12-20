@@ -54,7 +54,7 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 ## Appendix A. Feedback to Anthropic
 
-*Draft feedback for Anthropic. Not yet submitted.*
+*Submitted to Anthropic on 20 December 2026.*
 
 > About Claude Conjectures #24<br>
 > Web report: https://conjectures.claude.com/genome-gazing/24#b-ev-joints<br>
@@ -86,3 +86,4 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 - **19 December 2026** — Prepared this note on the initial release of [Genome Gazing #24](https://conjectures.claude.com/genome-gazing/24).
 - **20 December 2026** — Published this note on GitHub ([Wayback Machine snapshot of this repository](https://web.archive.org/web/20261220023505/https://github.com/KitaKen1/note-claude-conjectures-24-figure-5b)).
 - **20 December 2026** — Archived Anthropic’s [Genome Gazing #24](https://conjectures.claude.com/genome-gazing/24) to preserve the results and limitations reported for Figure 5b ([Wayback Machine snapshot of the original report](https://web.archive.org/web/20261220023620/https://conjectures.claude.com/genome-gazing/24)).
+- **20 December 2026** — Submitted [feedback](#appendix-a-feedback-to-anthropic) to Anthropic on [Genome Gazing #24](https://conjectures.claude.com/genome-gazing/24#b-ev-joints).
