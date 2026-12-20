@@ -54,13 +54,11 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 ## Appendix A. Feedback to Anthropic
 
-*Draft for the initial public release.*
+*Draft feedback for Anthropic. Not yet submitted.*
 
-> About Claude Conjectures #24  
-> https://conjectures.claude.com/genome-gazing/24#b-ev-joints
->
-> Technical report (Yoon et al., p. 14)  
-> https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf#page=15
+> About Claude Conjectures #24<br>
+> Web report: https://conjectures.claude.com/genome-gazing/24#b-ev-joints<br>
+> Technical paper (Yoon et al., p. 14): https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf#page=15
 >
 > I’m writing to highlight a difference in how the web report and the technical paper interpret Figure 5b.
 >
@@ -71,6 +69,10 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 > The technical paper goes further. On p. 14, the authors describe the partial RNAs as “capturing the assembly in progress.”
 >
 > The junction positions alone cannot tell us whether the RNAs were growing. The web report’s more cautious interpretation may therefore be a better fit for Figure 5b. Please consider describing the pattern on p. 14 as “consistent with stepwise assembly.”
+>
+> I’ve posted a more detailed explanation in the repository below.
+>
+> GitHub: https://github.com/KitaKen1/note-claude-conjectures-24-figure-5b
 
 ## Appendix B. Related work and scope
 
@@ -82,3 +84,5 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 ## History of this repository
 
 - **19 December 2026** — Prepared this note on the initial release of [Genome Gazing #24](https://conjectures.claude.com/genome-gazing/24).
+- **20 December 2026** — Published this note on GitHub ([Wayback Machine snapshot of this repository](https://web.archive.org/web/20261220023505/https://github.com/KitaKen1/note-claude-conjectures-24-figure-5b)).
+- **20 December 2026** — Archived Anthropic’s [Genome Gazing #24](https://conjectures.claude.com/genome-gazing/24) to preserve the results and limitations reported for Figure 5b ([Wayback Machine snapshot of the original report](https://web.archive.org/web/20261220023620/https://conjectures.claude.com/genome-gazing/24)).
